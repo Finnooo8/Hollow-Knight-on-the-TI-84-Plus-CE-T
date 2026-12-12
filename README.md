@@ -1,7 +1,5 @@
 # Hollow Knight – TI-84 Plus CE-T
 
-# Hollow Knight - Hornet.8xp edition!!
-
 A Hollow Knight-inspired boss fight for the TI-84 Plus CE-T, written in C using the CE C/C++ Toolchain (CEdev).
 
 The project recreates the fight against Hornet, bringing Hollow Knight-inspired combat, animations and mechanics to a graphing calculator.
@@ -16,41 +14,22 @@ The project recreates the fight against Hornet, bringing Hollow Knight-inspired 
 - **Custom graphics** – Handled sprites, animations and backgrounds.
 - **Particle effects** – Visual effects for combat and other interactions.
 
-Controls
+## Controls
 
-Button
-
-Action
-
-Arrow keys
-
-Change the direction the Knight is facing.
-
-Left / Right
-
-Move the Knight.
-
-ALPHA
-
-Attack in the direction the Knight is facing.
-
-2ND
-
-Jump.
-
-MATH
-
-Cast Vengeful Spirit.
-
-MODE
-
-Heal using Soul.
+| Button | Action |
+|---|---|
+| Arrow keys | Change the direction the Knight is facing. |
+| Left / Right | Move the Knight. |
+| **ALPHA** | Attack in the direction the Knight is facing. |
+| **2ND** | Jump. |
+| **MATH** | Cast Vengeful Spirit. |
+| **MODE** | Heal using Soul. |
 
 ## Screenshots
 
-\<!-- Add your gameplay screenshots here -->
+<!-- Add your gameplay screenshots here -->
 
-\<!-- Example: ![Gameplay]\(screenshots/gameplay.png) -->
+<!-- Example: ![Gameplay](screenshots/gameplay.png) -->
 
 ## Download
 
@@ -96,17 +75,16 @@ The complete source code and project assets are available in this repository.
 Feel free to explore the code, learn from the implementation or experiment with your own modifications.
 
 ## Credits and Disclaimer
-Additional Credits
+
+### Additional Credits
 
 Special thanks to the following artists, whose work served as inspiration for the character sprites used in this project:
 
-RobinEversunshine – Inspiration for the Knight sprite artwork.
-
-Guisante76 – Inspiration for the Hornet sprite artwork.
+- **[RobinEversunshine](https://github.com/RobinEversunshine/Godot_Pixelized_Hollow_Knight)** – Inspiration for the Knight sprite artwork.
+- **[Guisante76](https://www.deviantart.com/guisante76/art/Hornet-Sprites-1208252813)** – Inspiration for the Hornet sprite artwork.
 
 Hollow Knight is developed and published by Team Cherry.
 
 This is an unofficial fan-made project. It is not affiliated with, endorsed by or associated with Team Cherry.
 
 All rights to Hollow Knight and its original intellectual property belong to their respective owners.
-
