@@ -1,0 +1,298 @@
+palettes:
+  - name: mypalette
+    images: automatic
+    max-entries: 96
+    fixed-entries:
+      - color: {index: 0, r: 255, g: 0, b: 255}
+      - color: {index: 1, r: 255, g: 255, b: 255}
+      - color: {index: 2, r: 216, g: 8, b: 80}
+      - color: {index: 3, r: 0, g: 0, b: 0}
+  
+  - name: bgpalette
+    images: automatic
+    max-entries: 96
+  - name: hspalette
+    images: automatic
+    max-entries: 31
+  - name: knightpalette
+    images: automatic
+    max-entries: 15
+    fixed-entries:
+      - color: {index: 0, r: 255, g: 0, b: 255}
+  - name: hornetpalette
+    images: automatic
+    max-entries: 15
+    fixed-entries:
+      - color: {index: 0, r: 255, g: 0, b: 255}
+converts:
+  - name: gfx
+    palette: mypalette
+    style: palette
+    images:
+      - models/new_hs_logo.png
+      - models/hs_effects.png
+      - models/attuned.png
+      - models/ascended.png
+      - models/radiant.png
+      - models/home_screen_option_marker.png
+      - models/white_particle.png
+      - models/black_particle.png
+  - name: gfx2
+    palette: knightpalette
+    palette-offset: 223
+    style: palette
+    images:
+      - models/down_knight.png
+      - models/up_knight.png
+  # Knights animations.
+  - name: idle_knights
+    palette: knightpalette
+    palette-offset: 223
+    style: palette
+    tilesets:
+      tile-width: 12
+      tile-height: 29
+      images:
+        - models/idle_knights.png
+  - name: walk_knights
+    palette: knightpalette
+    palette-offset: 223
+    style: palette
+    tilesets:
+      tile-width: 13
+      tile-height: 28
+      images:
+        - models/walk_knights.png
+  - name: jump_knights
+    palette: knightpalette
+    palette-offset: 223
+    style: palette
+    tilesets:
+      tile-width: 16
+      tile-height: 28
+      images:
+        - models/jump_knights.png
+  # Knights attacks.
+  - name: attack_knights
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 24
+      tile-height: 20
+      images:
+        - models/attack_knights.png
+  - name: attack_knights_up
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 20
+      tile-height: 24
+      images:
+        - models/attack_knights_up.png
+  - name: attack_knights_down
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 20
+      tile-height: 24
+      images:
+        - models/attack_knights_down.png
+  - name: vengefull_spirit
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 38
+      tile-height: 20
+      images:
+        - models/vengefull_spirit.png
+  - name: soul_container
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 51
+      tile-height: 38
+      images:
+        - models/soul_container.png
+  - name: masks
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 10
+      tile-height: 13
+      images:
+        - models/masks.png
+  - name: healing_knight
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 19
+      tile-height: 29
+      images:
+        - models/healing.png
+  - name: death
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 37
+      tile-height: 29
+      images:
+        - models/death.png
+  # Background.
+  - name: back_ground_left_gfx
+    palette: bgpalette
+    palette-offset: 96
+    images:
+      - models/background_left.png
+  - name: back_ground_right_gfx
+    palette: bgpalette
+    palette-offset: 96
+    images:
+      - models/background_right.png
+  # Homescreen.
+  - name: hs_left_gfx
+    palette: hspalette
+    palette-offset: 192
+    images:
+      - models/hs_left.png
+  - name: hs_right_gfx
+    palette: hspalette
+    palette-offset: 192
+    images:
+      - models/hs_right.png
+  # Hornet.
+  - name: hornetSpriteGFX
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    images:
+      - models/hornet_TS.png
+      - models/hornet_TS0.png
+      - models/hornet_TS1.png
+      - models/hornet_TS2.png
+      - models/hornet_TS3.png
+      - models/hornet_TS4.png
+      - models/hornet_TS5.png
+      - models/hornet_TS6.png
+      - models/hornet_air_lunge.png
+  - name: hornet_idle
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    tilesets:
+      tile-width: 32
+      tile-height: 32
+      images:
+        - models/hornet_idle.png
+  - name: hornet_run
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    tilesets:
+      tile-width: 32
+      tile-height: 31
+      images:
+        - models/hornet_run.png
+  - name: hornet_throw
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    tilesets:
+      tile-width: 40
+      tile-height: 33
+      images:
+        - models/hornet_throw.png
+  - name: hornet_projectile
+    palette: mypalette
+    style: palette
+    tilesets:
+      tile-width: 45
+      tile-height: 5
+      images:
+        - models/hornet_projectile.png
+  - name: hornet_dash
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    tilesets:
+      tile-width: 40
+      tile-height: 23
+      images:
+        - models/hornet_dash.png
+  - name: hornet_jump
+    palette: hornetpalette
+    palette-offset: 238
+    style: palette
+    tilesets:
+      tile-width: 32
+      tile-height: 30
+      images:
+        - models/hornet_jump.png
+
+outputs:
+  - type: c
+    include-file: gfx.h
+    palettes:
+      - mypalette
+      - bgpalette
+      - hspalette
+      - knightpalette
+      - hornetpalette
+    converts:
+      - gfx
+      - gfx2
+      - idle_knights
+      - walk_knights
+      - jump_knights
+      - attack_knights
+      - attack_knights_up
+      - attack_knights_down
+      - vengefull_spirit
+      - hornet_idle
+      - soul_container
+      - masks
+      - healing_knight
+      - death
+      - hornet_run
+      - hornet_dash
+      - hornet_jump
+      - hornet_throw
+      - hornet_projectile
+      - hornetSpriteGFX
+    directory: gfx
+
+  # APPVARS.
+  - type: appvar
+    name: BGLEFT
+    source-format: c
+    include-file: background_left.h
+    directory: gfx
+    archived: true
+    converts:
+     - back_ground_left_gfx
+
+  - type: appvar
+    name: BGRIGHT
+    source-format: c
+    include-file: background_right.h
+    directory: gfx
+    archived: true
+    converts:
+     - back_ground_right_gfx
+
+  - type: appvar
+    name: HSLEFT
+    source-format: c
+    include-file: hs_left.h
+    directory: gfx
+    archived: true
+    converts:
+     - hs_left_gfx
+
+  - type: appvar
+    name: HSRIGHT
+    source-format: c
+    include-file: hs_right.h
+    directory: gfx
+    archived: true
+    converts:
+     - hs_right_gfx
